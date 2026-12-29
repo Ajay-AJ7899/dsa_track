@@ -140,6 +140,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3524-find-x-value-of-array-i](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -313,6 +314,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [1386-cinema-seat-allocation](https://github.com/Ajay-AJ7899/dsa_track/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ajay-AJ7899/dsa_track/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Math
@@ -431,6 +433,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ajay-AJ7899/dsa_track/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Ajay-AJ7899/dsa_track/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3524-find-x-value-of-array-i](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -635,6 +638,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0785-is-graph-bipartite](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0802-find-eventual-safe-states) |
 | [2076-process-restricted-friend-requests](https://github.com/Ajay-AJ7899/dsa_track/tree/master/2076-process-restricted-friend-requests) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -649,6 +653,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0207-course-schedule](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0802-find-eventual-safe-states) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -702,4 +707,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Ajay-AJ7899/dsa_track/tree/master/1201-ugly-number-iii) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
