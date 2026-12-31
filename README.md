@@ -641,6 +641,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0210-course-schedule-ii](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/Ajay-AJ7899/dsa_track/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Ajay-AJ7899/dsa_track/tree/master/2076-process-restricted-friend-requests) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Graph Coloring
