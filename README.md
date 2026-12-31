@@ -715,4 +715,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ajay-AJ7899/dsa_track/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Database
+|  |
+| ------- |
+| [1148-article-views-i](https://github.com/Ajay-AJ7899/dsa_track/tree/master/1148-article-views-i) |
 <!---LeetCode Topics End-->
