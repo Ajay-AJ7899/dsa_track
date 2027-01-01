@@ -396,6 +396,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0374-guess-number-higher-or-lower) |
 | [0611-valid-triangle-number](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0611-valid-triangle-number) |
 | [1201-ugly-number-iii](https://github.com/Ajay-AJ7899/dsa_track/tree/master/1201-ugly-number-iii) |
@@ -674,6 +675,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Ajay-AJ7899/dsa_track/tree/master/0374-guess-number-higher-or-lower) |
 ## String Matching
 |  |
